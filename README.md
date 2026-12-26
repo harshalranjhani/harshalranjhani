@@ -1,35 +1,52 @@
-# Hi there, I'm Harshal! 👋
+[![Harshal Ranjhani — Software engineer in Pune, India](assets/header.png)](https://harshalranjhani.in)
 
-## 👨‍💻 About Me
+[Portfolio](https://harshalranjhani.in) · [Blog](https://harshalranjhani.in/blog) · [Homelab](https://harshalranjhani.in/homelab) · [Résumé](https://harshalranjhani.in/resume) · [LinkedIn](https://www.linkedin.com/in/harshal-ranjhani) · [X](https://x.com/harshalranjhani) · [Email](mailto:mail@harshalranjhani.in)
 
-I'm a passionate developer and tech enthusiast with a love for creating innovative solutions and exploring the rhythm of code through music. When I'm not coding, you can find me exploring new playlists.
+I build **AI agents at [Unravel](https://unravel.tech)**. I work on how agents plan, call tools, and decide when to hand things back to a human. I also build the evaluations and tracing that help us spot where a run went wrong, why it was slow, or what made it expensive.
 
-- 📝 I'm currently a Software Development Engineer at [Unravel](https://unravel.tech).
-- 🌱 I’m currently exploring AI Agents and Harnesses and building systems that scale.
-- 💻 I've worked as an Associate Software Engineer at [rtCamp](https://rtcamp.com), Software Intern at [S20.AI](https://s20.ai), Full Stack Developer at [soundverse](https://soundverse.ai) and a Backend Developer at [jiibs](https://jiibs.com).
-- 💬 Ask me about Technology, Music, or anything you want to talk about.
-- 📫 How to reach me: [mail@harshalranjhani.in](mailto:mail@harshalranjhani.in)
-- ⚡ Fun fact: I believe in the power of late-night coding sessions and an endless supply of coffee.
-- 🔗 Connect with me [here](https://harshalranjhani.in/)
+Outside work, I run a [homelab](https://harshalranjhani.in/homelab) and build tools for my terminal. I also built and sold **raah.dev**.
 
+## Things I've built
 
-## 🛠 Skills
+| Project | What it does |
+| --- | --- |
+| [K8s Preview](https://k8s.harshalranjhani.in) | Pick a Docker image and get a live Kubernetes deployment on its own subdomain. It cleans itself up after 10 minutes. |
+| [genie](https://github.com/harshalranjhani/genie) | A Go CLI that helps manage files, inspect your system, and explain what it's doing along the way. |
+| [Blurt](https://github.com/harshalranjhani/blurt) | Hold a key, talk, and release. Whisper turns the recording into a daily Markdown note, entirely on your Mac. |
+| [Unhurried](https://github.com/harshalranjhani/unhurried) | Uses Gemma through Ollama to sort digital clutter overnight, with an offline fallback. |
+| [Asset Intelligence Copilot](https://github.com/harshalranjhani/industry-copilot) | Pairs a Pi agent with OpenUI to explore oil well data. Built for FlytBase Hack Day. |
 
-- Languages: TypeScript, JavaScript, Golang, Python, Java, C, C++.
-- Frameworks: React, Node.js, Express.js, Next.js, Nest.js, Redux, Django, React Native, Appwrite, FastAPI.
-- Tools: Docker, GCP, Git, Vercel, Netlify, Github Actions, LLMs.
-- Databases: MongoDB, MySQL, PostgreSQL.
+<details>
+<summary><b>More experiments and everyday tools</b></summary>
 
+- [orpeek](https://github.com/harshalranjhani/orpeek) shows OpenRouter spend and model usage in the terminal.
+- [preview](https://github.com/harshalranjhani/preview-cli) gives a local app a temporary HTTPS URL on your own domain.
+- [Alfred workflows](https://github.com/harshalranjhani/alfred-workflows) let me join meetings, review PRs, manage SSH connections, and control Apple Music without leaving the keyboard.
+- [ScopeCraft](https://github.com/harshalranjhani/scopecraft) helps freelancers draft private proposals with open models.
+- [paste](https://github.com/harshalranjhani/paste) is a self-hosted pastebin for sharing multiple files.
+- [bruh.help](https://github.com/harshalranjhani/bruh.help) pitted two models against each other on Stack Overflow questions. Five AI judges voted, then the audience got 30 seconds to pick a winner.
 
-## 📈 GitHub Contribution Graph
+</details>
 
-[![Harshal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=harshalranjhani&bg_color=ffcfe9&color=9e4c98&line=9e4c98&point=403d3d&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## Beyond the terminal
 
-[![An image of @harshalranjhani's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/harshalranjhani)](https://holopin.io/@harshalranjhani)
+I built an **industrial IoT platform** that tracked up to 50 machines across two plants. I ran the whole setup on-site, from MQTT ingestion and MySQL to dashboards and backups.
 
-## 🔗 Connect with me
+At **S20.ai**, I built Copilot Feeds, which used vision-language models to flag events in live camera streams. At **Soundverse**, I helped ship audio tools to **20,000+ users**. I've also worked at **rtCamp**, **Hypersift.ai**, and **Jiibs**, and written about React, Next.js, and AI tooling for **CodeParrot**.
 
-- LinkedIn: [Harshal Ranjhani](https://www.linkedin.com/in/harshal-ranjhani)
-- Twitter: [Harshal Ranjhani](https://twitter.com/ranjhaniharshal)
-- Website: [Portfolio](https://harshalranjhani.in)
+I studied computer science with a focus on IoT at **VIT**, led project teams at **IET-VIT**, and won the **YANTRA Hack-Track** hackathon.
 
+## Notes from my homelab
+
+- [Turning an old Wi-Fi-only laptop into a Proxmox server](https://harshalranjhani.in/blog/turning-an-old-wifi-only-laptop-into-a-proxmox-server)
+- [Running my own Git server with Forgejo](https://harshalranjhani.in/blog/running-my-own-git-server-with-forgejo)
+- [Getting a phone notification for every SSH login](https://harshalranjhani.in/blog/i-get-a-phone-ping-every-time-someone-sshs-into-my-server)
+- [Exposing services with Traefik and Cloudflare Tunnel](https://harshalranjhani.in/blog/exposing-homelab-services-with-traefik-and-cloudflare-tunnel)
+
+---
+
+**Try my portfolio in your terminal** or [see what I'm listening to](https://harshalranjhani.in/music).
+
+```sh
+curl https://www.harshalranjhani.in/api/cli
+```
